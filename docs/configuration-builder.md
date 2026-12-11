@@ -1,3 +1,6 @@
+---
+description: "Reference for Alfred's Configuration Builder (userconfigurationconfig): entry keys, how variables reach the binary and native nodes, per-widget config keys, and this project's history and max_attempts variables."
+---
 # Alfred Configuration Builder
 
 Alfred's Configuration Builder (`userconfigurationconfig` in `info.plist`) lets users

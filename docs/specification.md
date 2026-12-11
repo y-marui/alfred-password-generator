@@ -1,3 +1,6 @@
+---
+description: "Functional specification of the passgen keyword and its panc, split, pin, code, and help commands: result item fields, character-class diversity, pattern syntax, data flow, error handling, configuration variables, and constraints."
+---
 # Specification
 
 > Functional specification, behavior definition, and data flow for alfred-password-generator.

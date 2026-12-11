@@ -1,3 +1,6 @@
+---
+description: "Architecture of the Go Alfred workflow that generates passwords: the single entry binary, how a selected result is copied through native Conditional and Clipboard Output nodes, directory roles, dependencies, and the Configuration Builder variables."
+---
 # Architecture
 
 ## Overview
